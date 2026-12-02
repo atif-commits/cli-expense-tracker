@@ -11,4 +11,5 @@ A lightweight command-line expense tracker built in Python with zero external de
 
 ## How to Run
 ```bash
-python Expense_tracker.py'''
+python Expense_tracker.py
+'''
